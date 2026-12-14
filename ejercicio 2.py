@@ -23,7 +23,8 @@ try:
             print("Gastos de envío: 0.00 €")
             print("Total a pagar:", f"{importe:.2f}", "€")
         else:
-            total = importe + 4.95
+            gastos = 4.95
+            total = importe + gastos
             print("Gastos de envío: 4.95 €")
             print("Total a pagar:", f"{total:.2f}", "€")
 

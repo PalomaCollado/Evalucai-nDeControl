@@ -70,5 +70,5 @@ while True:
         print("Error: opción no válida.")
 
 print("Operaciones realizadas:", operaciones)
-print("Saldo final:", format(saldo, ".2f"), "€")
+print("Saldo final:", f"{saldo:.2f}", "€")
 
