@@ -36,4 +36,5 @@ else:
 print(f"Temperatura media: {media:.2f} ºC")
 print(f"Temperatura máxima: {tmax} ºC ")
 print(f"Días bajo cero: {diasbajocero}")
+print(f"Temperatura máxima: {tmax} ºC el día {dia_max}")
 print(mensaje)
